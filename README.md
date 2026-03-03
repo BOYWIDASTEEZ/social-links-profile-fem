@@ -47,4 +47,4 @@ This is a solution to the [Social links profile challenge on Frontend Mentor](ht
 
 ## Author
 
-- Frontend Mentor - [@BOYWIDASTEEZ](https://www.frontendmentor.io/profile/@BOYWIDASTEEZ)
+- Frontend Mentor - [@BOYWIDASTEEZ](https://www.frontendmentor.io/profile/BOYWIDASTEEZ)
